@@ -149,6 +149,7 @@ $name"
                 }
             }
         }
+        
     @Deprecated("Using activity result for Android 8 compatibility")
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
